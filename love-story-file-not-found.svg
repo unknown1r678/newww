@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="4" y="4" width="792" height="592" rx="24" fill="#f4f4f6" stroke="#b9b9c2" stroke-width="4" stroke-dasharray="18 12"/>
+<path d="M310 110h125l55 55v180H310z" fill="#fff" stroke="#6e6e7a" stroke-width="8" stroke-linejoin="round"/>
+<path d="M435 110v55h55" fill="none" stroke="#6e6e7a" stroke-width="8" stroke-linejoin="round"/>
+<g stroke="#6e6e7a" stroke-width="9" stroke-linecap="round" fill="none"><path d="M350 215l26 26m0-26l-26 26M424 215l26 26m0-26l-26 26M360 305q40-35 80 0"/></g>
+<text x="400" y="435" font-size="58" font-weight="bold" fill="#33333d">File Not Found</text>
+<text x="400" y="495" font-size="30" fill="#6e6e7a">Error 404: this memory ran away</text>
+</svg>
